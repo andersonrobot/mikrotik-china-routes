@@ -1,4 +1,4 @@
-#ChinaTelecom   2026-11-30-05
+#ChinaTelecom   2026-12-01-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -558,7 +558,7 @@ add action=lookup comment="" disabled=no dst-address=101.251.0.0/22 table=Route_
 add action=lookup comment="" disabled=no dst-address=101.251.80.0/20 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=101.251.128.0/20 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=101.251.160.0/20 table=Route_ChinaTelecom
-add action=lookup comment="" disabled=no dst-address=101.251.176.0/22 table=Route_ChinaTelecom
+add action=lookup comment="" disabled=no dst-address=101.251.176.0/21 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=101.251.192.0/18 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=101.254.0.0/20 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=101.254.32.0/19 table=Route_ChinaTelecom
@@ -572,6 +572,7 @@ add action=lookup comment="" disabled=no dst-address=101.254.128.0/17 table=Rout
 add action=lookup comment="" disabled=no dst-address=103.1.8.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.2.108.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.5.52.0/24 table=Route_ChinaTelecom
+add action=lookup comment="" disabled=no dst-address=103.5.168.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.5.192.0/23 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.5.194.0/24 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.6.220.0/22 table=Route_ChinaTelecom
@@ -892,6 +893,7 @@ add action=lookup comment="" disabled=no dst-address=103.222.32.0/23 table=Route
 add action=lookup comment="" disabled=no dst-address=103.222.40.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.222.176.0/21 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.222.216.0/22 table=Route_ChinaTelecom
+add action=lookup comment="" disabled=no dst-address=103.223.16.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.223.132.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.223.144.0/20 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=103.227.76.0/22 table=Route_ChinaTelecom
@@ -2058,6 +2060,7 @@ add action=lookup comment="" disabled=no dst-address=202.1.110.0/23 table=Route_
 add action=lookup comment="" disabled=no dst-address=202.38.132.0/23 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=202.38.134.0/24 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=202.41.152.0/21 table=Route_ChinaTelecom
+add action=lookup comment="" disabled=no dst-address=202.41.200.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=202.41.240.0/20 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=202.46.224.0/22 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=202.47.104.0/23 table=Route_ChinaTelecom

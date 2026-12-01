@@ -1,4 +1,4 @@
-#ChinaMobile   2026-11-30-05
+#ChinaMobile   2026-12-01-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -11,34 +11,27 @@ add address=1.119.128.0/18 comment="" disabled=no list=List_ChinaMobile
 add address=1.119.192.0/20 comment="" disabled=no list=List_ChinaMobile
 add address=8.128.4.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=8.128.32.0/19 comment="" disabled=no list=List_ChinaMobile
-add address=8.128.64.0/20 comment="" disabled=no list=List_ChinaMobile
+add address=8.128.64.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=8.128.96.0/20 comment="" disabled=no list=List_ChinaMobile
+add address=8.129.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=8.130.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=8.132.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=8.134.0.0/16 comment="" disabled=no list=List_ChinaMobile
+add address=8.132.0.0/14 comment="" disabled=no list=List_ChinaMobile
 add address=8.136.0.0/13 comment="" disabled=no list=List_ChinaMobile
 add address=8.144.0.0/14 comment="" disabled=no list=List_ChinaMobile
 add address=8.148.0.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=8.148.64.0/18 comment="" disabled=no list=List_ChinaMobile
 add address=8.148.128.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=8.149.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=8.150.0.0/20 comment="" disabled=no list=List_ChinaMobile
-add address=8.150.16.0/22 comment="" disabled=no list=List_ChinaMobile
-add address=8.150.24.0/21 comment="" disabled=no list=List_ChinaMobile
+add address=8.150.0.0/19 comment="" disabled=no list=List_ChinaMobile
+add address=8.150.32.0/21 comment="" disabled=no list=List_ChinaMobile
 add address=8.150.64.0/23 comment="" disabled=no list=List_ChinaMobile
-add address=8.152.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=8.154.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=8.155.199.0/24 comment="" disabled=no list=List_ChinaMobile
-add address=8.156.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=8.158.0.0/15 comment="" disabled=no list=List_ChinaMobile
+add address=8.152.0.0/13 comment="" disabled=no list=List_ChinaMobile
 add address=8.160.0.0/15 comment="" disabled=no list=List_ChinaMobile
 add address=8.162.0.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=8.163.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=8.164.0.0/14 comment="" disabled=no list=List_ChinaMobile
-add address=8.168.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=8.170.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=8.176.0.0/18 comment="" disabled=no list=List_ChinaMobile
-add address=8.176.64.0/19 comment="" disabled=no list=List_ChinaMobile
+add address=8.168.0.0/14 comment="" disabled=no list=List_ChinaMobile
+add address=8.176.0.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=8.176.128.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=14.103.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=16.2.142.0/23 comment="" disabled=no list=List_ChinaMobile
@@ -52,6 +45,7 @@ add address=36.221.0.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=36.255.164.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=39.96.0.0/13 comment="" disabled=no list=List_ChinaMobile
 add address=39.104.0.0/14 comment="" disabled=no list=List_ChinaMobile
+add address=39.108.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=39.128.0.0/10 comment="" disabled=no list=List_ChinaMobile
 add address=42.83.200.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=42.96.128.0/17 comment="" disabled=no list=List_ChinaMobile
@@ -93,14 +87,9 @@ add address=45.250.40.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=45.250.187.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=45.254.8.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=47.92.0.0/14 comment="" disabled=no list=List_ChinaMobile
-add address=47.96.0.0/13 comment="" disabled=no list=List_ChinaMobile
-add address=47.104.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=47.108.0.0/14 comment="" disabled=no list=List_ChinaMobile
-add address=47.113.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=47.114.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=47.116.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=47.118.0.0/16 comment="" disabled=no list=List_ChinaMobile
-add address=47.122.0.0/15 comment="" disabled=no list=List_ChinaMobile
+add address=47.96.0.0/12 comment="" disabled=no list=List_ChinaMobile
+add address=47.112.0.0/13 comment="" disabled=no list=List_ChinaMobile
+add address=47.120.0.0/14 comment="" disabled=no list=List_ChinaMobile
 add address=47.124.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=49.4.0.0/18 comment="" disabled=no list=List_ChinaMobile
 add address=49.4.64.0/19 comment="" disabled=no list=List_ChinaMobile
@@ -147,10 +136,7 @@ add address=54.222.116.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=54.222.128.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=54.223.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=58.30.0.0/15 comment="" disabled=no list=List_ChinaMobile
-add address=59.82.0.0/19 comment="" disabled=no list=List_ChinaMobile
-add address=59.82.32.0/20 comment="" disabled=no list=List_ChinaMobile
-add address=59.82.56.0/21 comment="" disabled=no list=List_ChinaMobile
-add address=59.82.64.0/18 comment="" disabled=no list=List_ChinaMobile
+add address=59.82.0.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=59.82.128.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=59.110.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=60.205.0.0/16 comment="" disabled=no list=List_ChinaMobile
@@ -228,7 +214,6 @@ add address=103.174.94.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=103.177.28.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=103.179.78.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=103.181.234.0/24 comment="" disabled=no list=List_ChinaMobile
-add address=103.189.154.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=103.190.122.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=103.191.102.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=103.192.0.0/22 comment="" disabled=no list=List_ChinaMobile
@@ -291,6 +276,7 @@ add address=111.235.174.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=111.235.181.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=111.235.182.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=112.0.0.0/10 comment="" disabled=no list=List_ChinaMobile
+add address=112.74.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=112.124.0.0/14 comment="" disabled=no list=List_ChinaMobile
 add address=113.18.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=113.44.96.0/19 comment="" disabled=no list=List_ChinaMobile
@@ -365,6 +351,7 @@ add address=119.3.160.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=119.3.192.0/18 comment="" disabled=no list=List_ChinaMobile
 add address=119.16.0.0/17 comment="" disabled=no list=List_ChinaMobile
 add address=119.16.128.0/18 comment="" disabled=no list=List_ChinaMobile
+add address=119.23.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=119.38.208.0/20 comment="" disabled=no list=List_ChinaMobile
 add address=119.42.224.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=119.44.0.0/22 comment="" disabled=no list=List_ChinaMobile
@@ -404,7 +391,7 @@ add address=120.72.182.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=120.72.184.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=120.72.188.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=120.72.190.0/24 comment="" disabled=no list=List_ChinaMobile
-add address=120.76.0.0/15 comment="" disabled=no list=List_ChinaMobile
+add address=120.76.0.0/14 comment="" disabled=no list=List_ChinaMobile
 add address=120.130.0.0/18 comment="" disabled=no list=List_ChinaMobile
 add address=120.130.64.0/19 comment="" disabled=no list=List_ChinaMobile
 add address=120.131.18.0/24 comment="" disabled=no list=List_ChinaMobile
