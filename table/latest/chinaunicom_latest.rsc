@@ -1,4 +1,4 @@
-#ChinaUnicom   2026-12-10-05
+#ChinaUnicom   2026-12-11-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -498,7 +498,7 @@ add action=lookup comment="" disabled=no dst-address=103.77.28.0/22 table=Route_
 add action=lookup comment="" disabled=no dst-address=103.77.132.0/22 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=103.79.24.0/22 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=103.79.200.0/22 table=Route_ChinaUnicom
-add action=lookup comment="" disabled=no dst-address=103.79.228.0/23 table=Route_ChinaUnicom
+add action=lookup comment="" disabled=no dst-address=103.79.229.0/24 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=103.82.224.0/22 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=103.85.84.0/23 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=103.85.172.0/22 table=Route_ChinaUnicom
@@ -1521,7 +1521,7 @@ add action=lookup comment="" disabled=no dst-address=203.107.20.0/22 table=Route
 add action=lookup comment="" disabled=no dst-address=203.107.26.0/23 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=203.107.28.0/22 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=203.107.32.0/19 table=Route_ChinaUnicom
-add action=lookup comment="" disabled=no dst-address=203.107.70.0/24 table=Route_ChinaUnicom
+add action=lookup comment="" disabled=no dst-address=203.107.70.0/23 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=203.107.72.0/21 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=203.107.80.0/21 table=Route_ChinaUnicom
 add action=lookup comment="" disabled=no dst-address=203.107.96.0/23 table=Route_ChinaUnicom
