@@ -1,4 +1,4 @@
-#ChinaMobile   2026-12-15-05
+#ChinaMobile   2026-12-16-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -60,9 +60,10 @@ add action=lookup comment="" disabled=no dst-address=43.196.0.0/16 table=Route_C
 add action=lookup comment="" disabled=no dst-address=43.227.140.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.229.216.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.239.172.0/23 table=Route_ChinaMobile
+add action=lookup comment="" disabled=no dst-address=43.240.0.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.240.60.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.240.136.0/22 table=Route_ChinaMobile
-add action=lookup comment="" disabled=no dst-address=43.241.49.0/24 table=Route_ChinaMobile
+add action=lookup comment="" disabled=no dst-address=43.241.48.0/23 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.241.50.0/24 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.241.76.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=43.242.84.0/22 table=Route_ChinaMobile
@@ -173,8 +174,7 @@ add action=lookup comment="" disabled=no dst-address=103.25.24.0/22 table=Route_
 add action=lookup comment="" disabled=no dst-address=103.25.36.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=103.35.104.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=103.36.36.0/22 table=Route_ChinaMobile
-add action=lookup comment="" disabled=no dst-address=103.37.44.0/24 table=Route_ChinaMobile
-add action=lookup comment="" disabled=no dst-address=103.37.47.0/24 table=Route_ChinaMobile
+add action=lookup comment="" disabled=no dst-address=103.37.44.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=103.44.58.0/23 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=103.45.160.0/22 table=Route_ChinaMobile
 add action=lookup comment="" disabled=no dst-address=103.49.12.0/22 table=Route_ChinaMobile
