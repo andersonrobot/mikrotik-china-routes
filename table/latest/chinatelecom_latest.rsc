@@ -1,4 +1,4 @@
-#ChinaTelecom   2026-12-17-05
+#ChinaTelecom   2026-12-18-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -1435,7 +1435,6 @@ add action=lookup comment="" disabled=no dst-address=118.242.40.0/24 table=Route
 add action=lookup comment="" disabled=no dst-address=118.244.0.0/21 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=118.244.192.0/19 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=118.244.224.0/20 table=Route_ChinaTelecom
-add action=lookup comment="" disabled=no dst-address=118.247.0.0/16 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=118.248.0.0/13 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=119.0.0.0/15 table=Route_ChinaTelecom
 add action=lookup comment="" disabled=no dst-address=119.2.128.0/17 table=Route_ChinaTelecom
