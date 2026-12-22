@@ -1,4 +1,4 @@
-#ALL_China   2026-12-21-05
+#ALL_China   2026-12-22-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -75,10 +75,7 @@ add action=lookup comment="" disabled=no dst-address=8.220.128.0/18 table=Route_
 add action=lookup comment="" disabled=no dst-address=8.221.0.0/17 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=8.222.16.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=8.222.128.0/17 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=9.151.32.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=9.151.224.0/21 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=9.232.64.0/21 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=9.237.80.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=9.249.48.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=13.141.58.0/23 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=13.141.114.0/23 table=Route_ALL_China
@@ -263,18 +260,17 @@ add action=lookup comment="" disabled=no dst-address=43.129.0.0/19 table=Route_A
 add action=lookup comment="" disabled=no dst-address=43.129.64.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.129.128.0/17 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.132.96.0/19 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.132.128.0/17 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=43.132.192.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.134.192.0/19 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.135.0.0/17 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=43.135.0.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.136.0.0/13 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.144.0.0/15 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.152.68.0/23 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.152.108.0/22 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.152.114.0/23 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.152.116.0/22 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.154.64.0/18 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.154.128.0/17 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.155.0.0/18 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=43.154.108.0/23 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=43.154.192.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.157.68.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.157.115.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.157.116.0/24 table=Route_ALL_China
@@ -287,7 +283,7 @@ add action=lookup comment="" disabled=no dst-address=43.159.24.0/23 table=Route_
 add action=lookup comment="" disabled=no dst-address=43.159.30.0/23 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.159.192.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.161.128.0/17 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=43.162.128.0/17 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=43.162.128.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.163.128.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.164.64.0/19 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=43.164.112.0/23 table=Route_ALL_China
@@ -1001,7 +997,6 @@ add action=lookup comment="" disabled=no dst-address=101.32.64.0/20 table=Route_
 add action=lookup comment="" disabled=no dst-address=101.32.176.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=101.32.192.0/19 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=101.33.32.0/21 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=101.33.114.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=101.33.116.0/22 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=101.33.120.0/21 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=101.33.128.0/17 table=Route_ALL_China
@@ -2907,7 +2902,6 @@ add action=lookup comment="" disabled=no dst-address=129.226.8.0/21 table=Route_
 add action=lookup comment="" disabled=no dst-address=129.226.48.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=129.226.64.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=129.226.96.0/19 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=129.226.128.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=129.226.160.0/19 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=129.226.224.0/19 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=130.36.146.0/23 table=Route_ALL_China
@@ -3049,7 +3043,6 @@ add action=lookup comment="" disabled=no dst-address=149.40.85.0/24 table=Route_
 add action=lookup comment="" disabled=no dst-address=149.40.88.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=149.40.90.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=149.40.92.0/23 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=149.41.0.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=149.87.142.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=149.87.145.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=149.87.146.0/24 table=Route_ALL_China
@@ -3317,7 +3310,9 @@ add action=lookup comment="" disabled=no dst-address=178.93.215.0/24 table=Route
 add action=lookup comment="" disabled=no dst-address=178.93.241.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.94.17.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.94.169.0/24 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=178.94.189.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.94.190.0/24 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=178.94.220.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.95.75.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.95.137.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=178.95.168.0/24 table=Route_ALL_China
