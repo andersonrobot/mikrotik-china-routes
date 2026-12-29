@@ -1,4 +1,4 @@
-#ALL_China   2026-12-28-05
+#ALL_China   2026-12-29-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip route rule
@@ -3804,6 +3804,7 @@ add action=lookup comment="" disabled=no dst-address=203.79.0.0/23 table=Route_A
 add action=lookup comment="" disabled=no dst-address=203.80.57.0/24 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=203.80.144.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=203.82.0.0/23 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=203.82.252.0/22 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=203.83.224.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=203.86.0.0/19 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=203.86.43.0/24 table=Route_ALL_China
@@ -4066,10 +4067,7 @@ add action=lookup comment="" disabled=no dst-address=211.90.128.0/18 table=Route
 add action=lookup comment="" disabled=no dst-address=211.90.192.0/20 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=211.90.216.0/21 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=211.90.224.0/19 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=211.91.0.0/18 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=211.91.64.0/19 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=211.91.96.0/20 table=Route_ALL_China
-add action=lookup comment="" disabled=no dst-address=211.91.120.0/21 table=Route_ALL_China
+add action=lookup comment="" disabled=no dst-address=211.91.0.0/17 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=211.91.128.0/18 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=211.91.216.0/21 table=Route_ALL_China
 add action=lookup comment="" disabled=no dst-address=211.91.224.0/19 table=Route_ALL_China
